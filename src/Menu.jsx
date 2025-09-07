@@ -8,7 +8,7 @@ function Menu() {
   return (
     <nav className="navbar">
       {/* Logo / Brand */}
-      <div className="logo">Samachar 360</div>
+      <div className="logo">Samachar360</div>
 
       {/* Hamburger button (mobile) */}
       <div className="hamburger" onClick={() => setIsOpen(!isOpen)}>
