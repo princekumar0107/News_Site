@@ -1,0 +1,104 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #8245ec;
+  padding: 12px 25px;
+  color: rgb(232, 230, 230);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+/* Links */
+.mylink {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.mylink:hover {
+  color: #ff9800;
+}
+
+/* Hamburger button (hidden by default) */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #8245ec;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+  }
+
+  .nav-links.active {
+    max-height: 400px; /* enough to show menu */
+  }
+
+  .nav-links .mylink {
+    padding-top: 5px;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #444;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .menu{
+    padding: 15px 0px;
+    background-color: blue;
+    margin-bottom: 5px;
+}
+
+.mylink{
+    padding: 15px 40px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.mylink:hover{
+    background-color: rgb(15, 15, 57);
+    border-radius: 10px;
+} */

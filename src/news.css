@@ -1,0 +1,81 @@
+/* Main container */
+.main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Each news card */
+.data {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.data:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.idata {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Content */
+.content {
+  padding: 15px;
+}
+
+.content h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.content p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .content h2 {
+    font-size: 16px;
+  }
+  .content p {
+    font-size: 13px;
+  }
+}
+
+.data{
+    border: 2px solid #8245ec;
+}
+
+
+
+/* .main{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 15px;
+}
+
+.data{
+    border: 2px solid blue;
+}
+
+.data .idata{
+    height: auto;
+    max-width: 100%;
+}
+
+.content{
+    padding: 15px;
+    text-align: justify;
+} */

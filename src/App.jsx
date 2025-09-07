@@ -1,0 +1,27 @@
+import React from 'react'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import News from './News'
+import Menu from './Menu'
+
+
+function App() {
+  return (
+    <>
+    <BrowserRouter>
+    <Menu/>
+      <Routes>
+        <Route path="/" element={<News category="all"/>}/>
+        <Route path="/business" element={<News category="business"/>}/>
+        <Route path="/technology" element={<News category="technology"/>}/>
+        <Route path="/sports" element={<News category="sports"/>}/>
+        <Route path="/politics" element={<News category="politics"/>}/> 
+
+      </Routes>
+    
+    </BrowserRouter>
+    
+    </>
+  )
+}
+
+export default App
